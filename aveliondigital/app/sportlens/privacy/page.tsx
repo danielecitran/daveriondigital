@@ -27,7 +27,7 @@ export default function SportLensPrivacyPage() {
       eyebrow="Legal"
       pageTitle="Privacy Policy"
       provider="Provided by Daverion Digital"
-      date="Last updated: October 27, 2026"
+      date="Last updated: December 9, 2026"
     >
       <DocSection heading="Introduction">
         This Privacy Policy explains how Daverion Digital KLG processes personal data when you use
@@ -46,9 +46,10 @@ export default function SportLensPrivacyPage() {
         <BulletList
           items={[
             "You don't need an account to use SportLens.",
-            "There are no ads, no analytics and no tracking in the app.",
+            "There are no ads in the app, and we don't track you across other apps or websites.",
+            "We measure how well our own advertising for SportLens works. For that, Apple and Meta tell us which of our campaigns led to an install or a subscription (see 3.7).",
             "Your settings and your Scout chat history are stored on your phone, not on our servers.",
-            "Data leaves your phone only when it has to: to load games and picks from our server, to answer your Scout questions (through OpenAI), to manage your subscription (through Apple and RevenueCat), and when the app loads team logos.",
+            "Data leaves your phone only when it has to: to load games and picks from our server, to answer your Scout questions (through OpenAI), to manage your subscription (through Apple and RevenueCat), to measure our own advertising (through Apple, RevenueCat and Meta), and when the app loads team logos.",
           ]}
         />
       </DocSection>
@@ -104,25 +105,40 @@ export default function SportLensPrivacyPage() {
           this correspondence as long as needed for your request and for statutory retention
           periods.
         </SubSection>
+
+        <SubSection heading="3.7 Measuring our advertising">
+          We advertise SportLens on the App Store (Apple Ads) and on Meta&apos;s platforms (Facebook
+          and Instagram). To see which campaigns lead to installs and subscriptions, the app does two
+          things:
+          <BulletList
+            items={[
+              "Apple Ads. The app asks Apple whether your install followed a tap on one of our App Store ads. Apple answers with the campaign, ad group and keyword, without identifying you. RevenueCat receives this answer and stores it with your anonymous app user ID and your subscription status.",
+              "Meta. The app contains Meta's software development kit (SDK). When the app is installed and opened, the SDK sends Meta an anonymous ID created for this installation of the app, the event (install or app open), the app and SDK version, device model, operating system version, language, time zone and your IP address. When a subscription starts or renews, RevenueCat sends Meta that event with its price and currency and the same anonymous ID. For this, RevenueCat also stores that anonymous ID and the identifier your device gives to apps from the same developer (IDFV).",
+            ]}
+          />
+          We do not ask for permission to track you, and the app does not read your device&apos;s
+          advertising identifier (IDFA). Meta uses the data to show us, in aggregated form, how our
+          campaigns perform, and processes it under its own terms and privacy policy.
+        </SubSection>
       </DocSection>
 
       <DocSection heading="4. Purposes and legal bases">
         We process personal data to provide SportLens and your subscription, to answer your Scout
-        questions, to keep the Service secure and working, to handle support requests, and to meet
-        legal obligations.
+        questions, to keep the Service secure and working, to handle support requests, to measure the
+        effectiveness of our own advertising, and to meet legal obligations.
         <br />
         <br />
         Where the GDPR applies, the legal bases are the performance of our contract with you (Art.
         6(1)(b) GDPR), your consent for sending Scout questions to OpenAI (Art. 6(1)(a) GDPR),
-        which you can withdraw at any time with effect for the future, our legitimate interest in a secure and reliable service (Art. 6(1)(f)
+        which you can withdraw at any time with effect for the future, our legitimate interest in a secure and reliable service and in measuring the effectiveness of our own advertising (Art. 6(1)(f)
         GDPR), and compliance with legal obligations (Art. 6(1)(c) GDPR).
       </DocSection>
 
       <DocSection heading="5. What we don't do">
         <BulletList
           items={[
-            "We don't show ads or use advertising SDKs.",
-            "We don't use analytics or track you across other apps or websites.",
+            "We don't show ads in the app.",
+            "We don't track you across other apps or websites, and we don't read your device's advertising identifier.",
             "We don't sell or rent personal data.",
             "We don't use profiling or automated decisions that have legal or similarly significant effects on you.",
           ]}
@@ -136,11 +152,12 @@ export default function SportLensPrivacyPage() {
           rows={[
             ["Hetzner Online GmbH", "Hosting of our server", "Germany"],
             ["OpenAI, L.L.C.", "Answers from Scout", "USA"],
-            ["RevenueCat, Inc.", "Subscription management", "USA"],
+            ["RevenueCat, Inc.", "Subscription management, advertising measurement", "USA"],
+            ["Meta Platforms Ireland Ltd.", "Measuring our advertising on Facebook and Instagram", "Ireland, USA"],
           ]}
         />
         Apple (App Store) and Google (Google Play) process payment data as independent controllers
-        under their own privacy policies. ESPN, API-Sports and jsDelivr act independently when serving images.
+        under their own privacy policies. Apple also provides the Apple Ads information described in 3.7. ESPN, API-Sports and jsDelivr act independently when serving images.
         We disclose data to authorities only where we are legally required to.
       </DocSection>
 
@@ -161,6 +178,7 @@ export default function SportLensPrivacyPage() {
             ["Scout conversations", "not stored by us; up to 30 days at OpenAI for abuse monitoring"],
             ["Settings and chat history", "on your device until you delete them or the app"],
             ["Subscription records", "as long as needed for your subscription and statutory retention"],
+            ["Advertising measurement data", "at RevenueCat together with the subscription records; at Meta according to Meta's own retention rules"],
             ["Support emails", "as long as needed for your request and statutory retention"],
           ]}
         />
