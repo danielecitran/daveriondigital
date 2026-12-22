@@ -50,7 +50,7 @@ export const S = {
     { stat: "75,000+", label: "past games behind the model" },
     { stat: "30+", label: "bookmakers averaged on every game" },
     { stat: "7", label: "sports, from the Premier League to the UFC" },
-    { stat: "0", label: "ads or trackers in the app" },
+    { stat: "0", label: "ads in the app" },
   ],
   bento: {
     heading: "Built around how you bet.",
